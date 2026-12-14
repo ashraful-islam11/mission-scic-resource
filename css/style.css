@@ -1,0 +1,717 @@
+
+/* ==================================
+   1. Global Styles
+================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg-primary: #0b1120;
+    --bg-secondary: #111a2e;
+    --bg-card: #141f34;
+    --bg-light: #1b2a47;
+
+    --primary: #6366f1;
+    --primary-light: #818cf8;
+
+    --text-primary: #ffffff;
+    --text-secondary: #9caec6;
+
+    --border: #293954;
+
+    --radius: 14px;
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ==================================
+   2. Navbar
+================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(17, 26, 46, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 17px 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text-primary);
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--primary-light);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary-light);
+}
+
+.nav-badge {
+    background: #27375e;
+    color: #a5b4fc;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* ==================================
+   3. Hero Section
+================================== */
+
+.hero,
+.page-hero {
+    text-align: center;
+    background:
+        radial-gradient(circle at top, #263c78 0%, transparent 60%),
+        #101b31;
+}
+
+.home-hero {
+    padding: 105px 20px;
+}
+
+.page-hero {
+    padding: 75px 20px 85px;
+}
+
+.hero-label {
+    display: inline-block;
+    background: #27375e;
+    color: #a5b4fc;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 23px;
+    letter-spacing: 0.5px;
+}
+
+.hero h1,
+.page-hero h1 {
+    font-size: clamp(38px, 6vw, 62px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span,
+.page-hero h1 span {
+    color: var(--primary-light);
+}
+
+.hero p,
+.page-hero p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #b5c0d5;
+    font-size: 15px;
+}
+
+.hero-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.info-item {
+    background: #1b2a47;
+    border: 1px solid #34476b;
+    padding: 9px 15px;
+    border-radius: 9px;
+    color: #d5def1;
+    font-size: 12px;
+}
+
+.back-link {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 30px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    transition: var(--transition);
+}
+
+.back-link:hover {
+    color: var(--primary-light);
+}
+
+
+/* ==================================
+   4. Buttons
+================================== */
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 11px 17px;
+    background: var(--primary);
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.btn:hover {
+    background: var(--primary-light);
+    color: #101b31;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border-color: #6876c9;
+    color: #c7d2fe;
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.full-btn {
+    width: 100%;
+}
+
+
+/* ==================================
+   5. Common Sections
+================================== */
+
+.section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.left-heading {
+    text-align: left;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--primary-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2,
+.next-assignment h2,
+.announcement h2 {
+    font-size: 29px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+
+/* ==================================
+   6. Assignment Overview Cards
+================================== */
+
+.assignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 27px;
+}
+
+.assignment-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.assignment-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-light);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.assignment-image {
+    width: 100%;
+    height: 230px;
+    display: block;
+    object-fit: cover;
+}
+
+.assignment-content {
+    padding: 25px;
+}
+
+.assignment-content h3 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.assignment-content p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.assignment-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-bottom: 20px;
+    color: #a5b4fc;
+    font-size: 11px;
+}
+
+
+/* ==================================
+   7. Category Badge
+================================== */
+
+.category {
+    display: inline-block;
+    width: fit-content;
+    background: #27375e;
+    color: #a5b4fc;
+    padding: 5px 11px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+}
+
+
+/* ==================================
+   8. Resource Groups & Grid
+================================== */
+
+.resource-group {
+    margin-bottom: 75px;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+
+/* ==================================
+   9. Resource Cards
+================================== */
+
+.resource-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.resource-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-light);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
+}
+
+.card-image {
+    display: block;
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.resource-card:hover .card-image {
+    transform: scale(1.025);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px;
+    min-width: 0;
+}
+
+.card-body h3 {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 13px 0 10px;
+}
+
+.card-body p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+    flex: 1;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #26354d;
+}
+
+.resource-type {
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* ==================================
+   10. Announcement
+================================== */
+
+.announcement-section {
+    padding-top: 15px;
+    padding-bottom: 55px;
+}
+
+.announcement {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    background: #172642;
+    border: 1px solid #354c79;
+    border-radius: var(--radius);
+    padding: 28px;
+}
+
+.announcement-icon {
+    font-size: 32px;
+}
+
+.announcement h2 {
+    font-size: 21px;
+    margin-top: 12px;
+}
+
+.announcement p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--primary-light);
+    font-size: 12px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.text-link:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+/* ==================================
+   11. Submission Checklist
+================================== */
+
+.submission-box {
+    margin-top: 5px;
+}
+
+.submission-list {
+    padding-left: 20px;
+    margin: 18px 0;
+    color: #d4dded;
+}
+
+.submission-list li {
+    padding: 5px 0;
+    font-size: 13px;
+}
+
+
+/* ==================================
+   12. Next Assignment
+================================== */
+
+.next-assignment {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 35px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.next-assignment h2 {
+    font-size: 24px;
+}
+
+.next-assignment p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* ==================================
+   13. Footer
+================================== */
+
+.footer {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border);
+    padding: 38px 0;
+    text-align: center;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.copyright {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+
+/* ==================================
+   14. Tablet Responsive
+================================== */
+
+@media (max-width: 950px) {
+
+    .resource-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nav-content {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .card-image {
+        height: 200px;
+    }
+}
+
+
+/* ==================================
+   15. Mobile Responsive
+================================== */
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        padding: 14px 0;
+    }
+
+    .nav-content {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-badge {
+        font-size: 9px;
+    }
+
+    .home-hero {
+        padding: 75px 12px;
+    }
+
+    .page-hero {
+        padding: 55px 12px 65px;
+    }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p,
+    .page-hero p {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .assignment-grid,
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assignment-image {
+        height: 210px;
+    }
+
+    .card-image {
+        height: 210px;
+    }
+
+    .announcement {
+        flex-direction: column;
+        padding: 22px;
+        gap: 12px;
+    }
+
+    .announcement h2 {
+        font-size: 19px;
+    }
+
+    .next-assignment {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+    }
+
+    .next-assignment .btn {
+        width: 100%;
+    }
+
+    .resource-group {
+        margin-bottom: 55px;
+    }
+
+    .card-footer {
+        align-items: center;
+    }
+}
